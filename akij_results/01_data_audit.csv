@@ -1,0 +1,24 @@
+item,value,note
+n_shift_records,261,261 = 87 records per shift x 3 shifts
+n_unique_production_days,87,90-day span minus absent days
+day_index_range,1-90,
+absent_day_indices,"[23, 24, 67]",3 whole days x 3 shifts = 9 missing records
+missing_records_in_train_block(day<=71),9,explains 213-204 = 9
+date_span,2025-11-01 to 2026-01-29,
+records_shift_A/B/C,87/87/87,"equal 87/87/87 -> whole days missing, not shifts"
+n_missing::moisture_%,0,exact count ('a small number' is not enough)
+n_missing::peak_temp_C,0,exact count ('a small number' is not enough)
+n_missing::roller_speed_hz,0,exact count ('a small number' is not enough)
+n_missing::dryer_inlet_temp_C,0,exact count ('a small number' is not enough)
+n_missing::exhaust_temp_C,2,exact count ('a small number' is not enough)
+n_missing::tile_weight_kg_m2,0,exact count ('a small number' is not enough)
+n_missing::tile_thickness_mm,0,exact count ('a small number' is not enough)
+n_missing::defect_rate_%,0,exact count ('a small number' is not enough)
+target_definition_check,defect_rate = 100 - grade_1_% - grade_2_% (max |err| 0.010 pp = rounding),defect rate is now explicitly defined
+tiles_per_shift_min/mean/max,5314/6707/8053,derived from production m2 / 0.36 m2 (input for the noise ceiling)
+roller_speed_hz_observed_range,26.0-30.0,"Table 1: unit confirmed by the plant (inverter Hz, 2026-11-22)"
+defect_definition_confirmed_with_plant,"grade_1 = first quality; grade_2 = B-grade = flaws <= 5 mm (shade variation 10-20%, liner 1.2-5 mm, glaze drop, kiln dust max 3 pcs/tile, water drop, lumps, lunette, press dust, pinhole max 3 pcs/tile, iron spot, charger problem, chipping, print problem, polish scratch, contamination, body crack, dimple, surface crack); defect_rate = REJECTED share = flaws > 5 mm (lamination, colour drop, glaze drop, cooling crack, surface crack, chipping, broken, body crack, shade variation)","documented from the plant's wall-mounted QC criteria board (photo, 2026-11-22)"
+inspection_mode_confirmed_with_plant,"complete, not sampled: sorters classify EVERY tile on the line (grade 1 / B-grade / rejected); the QC dept's 2nd step - one lot of 72 tiles every 30 min - is an audit and does NOT generate the recorded grade/defect percentages",see 15_noise_ceiling.csv for the empirical variance-floor check
+stream_present::raw-material batch composition,NO - not in the provided dataset,roadmap must stay a hypothesis unless these streams are merged
+stream_present::press tooling maintenance,NO - not in the provided dataset,roadmap must stay a hypothesis unless these streams are merged
+stream_present::glaze rheology,NO - not in the provided dataset,roadmap must stay a hypothesis unless these streams are merged

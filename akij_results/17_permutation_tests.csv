@@ -1,0 +1,7 @@
+Model,observed_CV_R2,null_mean,null_sd,null_p95,perm_p_value
+Linear Regression,-0.158,-0.2071,0.0932,-0.0896,0.3433
+Ridge Regression,-0.1478,-0.1914,0.0842,-0.0849,0.3433
+Random Forest,-0.1362,-0.1671,0.0675,-0.0852,0.3483
+Gradient Boosting,-0.3773,-0.4536,0.1394,-0.2341,0.3234
+SVR,-0.3392,-0.3466,0.0963,-0.1961,0.5174
+MAX across models (selection-corrected),-0.1362,-0.1504,0.0649,-0.0768,0.4726

@@ -1,0 +1,8 @@
+Feature,window,n,Pearson_r,Pearson_p,Spearman_rho,Spearman_p,BH_adj_p_Pearson,survives_BH_Pearson,BH_adj_p_Spearman,survives_BH_Spearman
+roller_speed_hz,train (n=204),204,-0.1424,0.0421,-0.1344,0.0553,0.2947,False,0.3871,False
+peak_temp_C,train (n=204),204,0.1068,0.1284,0.0911,0.1952,0.4494,False,0.6832,False
+exhaust_temp_C,train (n=204),204,-0.0838,0.2337,-0.0663,0.3462,0.5453,False,0.8078,False
+tile_thickness_mm,train (n=204),204,-0.0617,0.3809,-0.024,0.7335,0.6666,False,0.8536,False
+moisture_%,train (n=204),204,-0.0287,0.6834,-0.0405,0.5649,0.8757,False,0.8536,False
+tile_weight_kg_m2,train (n=204),204,0.0151,0.8304,0.0281,0.69,0.8757,False,0.8536,False
+dryer_inlet_temp_C,train (n=204),204,0.011,0.8757,0.013,0.8536,0.8757,False,0.8536,False

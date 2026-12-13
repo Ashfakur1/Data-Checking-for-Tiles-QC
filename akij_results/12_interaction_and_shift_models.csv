@@ -1,0 +1,13 @@
+model,CV_R2_train_tss,holdout_R2,detail,Model,n
+7 continuous features (Linear),-0.158,,,,
++ shift dummies + shift x roller-speed interaction,-0.1725,,delta vs base = -0.0145 ( interaction channel),,
+shift dummies ONLY (categorical baseline),-0.0056,0.0337,between-shift structure only,,
+A,-0.3456,0.1438,"per-shift CV (TSS(3, gap=3)) within shift",Linear,68.0
+A,0.0088,0.0514,"per-shift CV (TSS(3, gap=3)) within shift",Random Forest (light),68.0
+A,-0.3299,0.4,"per-shift CV (TSS(3, gap=3)) within shift",Grad. Boosting (light),68.0
+B,-0.521,0.2132,"per-shift CV (TSS(3, gap=3)) within shift",Linear,68.0
+B,-0.2101,0.0369,"per-shift CV (TSS(3, gap=3)) within shift",Random Forest (light),68.0
+B,-0.5138,0.1566,"per-shift CV (TSS(3, gap=3)) within shift",Grad. Boosting (light),68.0
+C,-0.7404,0.6754,"per-shift CV (TSS(3, gap=3)) within shift",Linear,68.0
+C,-0.3097,0.2664,"per-shift CV (TSS(3, gap=3)) within shift",Random Forest (light),68.0
+C,-0.7565,0.5526,"per-shift CV (TSS(3, gap=3)) within shift",Grad. Boosting (light),68.0

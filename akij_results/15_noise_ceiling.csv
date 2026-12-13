@@ -1,0 +1,9 @@
+metric,value,detail
+tiles inspected per shift (min/mean/max),5314 / 6707 / 8053,production m2 / 0.36 m2; COMPLETE 100% sorter classification confirmed by the plant
+"per-shift binomial SE of defect rate (mean, pp)",0.157,range 0.110-0.206 pp
+observed SD of shift defect rate (pp),0.2777,mean rate 1.671%
+variance share of counting noise,0.323,mean(SE^2) / SD^2 - independent-tile LOWER bound on the noise share
+ceiling on any model's R2 (upper bound),0.677,1 - noise share; inspection clustering would push the true ceiling DOWN
+tiles/shift implied if observed variance were PURE counting noise,2130.0,actual mean is 6707 -> observed variance is NOT pure counting noise
+inspection mode,"complete (100% sorter classification, confirmed by plant 2026-11-22)",QC dept 2nd step = one 72-tile audit lot every 30 min; the audit does NOT generate the recorded rates
+"audit-lot counting floor SD (n = 576-1,152 tiles/shift)",0.378-0.534 pp,"binomial SD the series would show if rates came from counting 72-tile audit lots (8-16 lots/shift); observed SD 0.278 pp is BELOW this floor, so the recorded rates CANNOT be audit-lot counts - they must come from the full sorting classification"

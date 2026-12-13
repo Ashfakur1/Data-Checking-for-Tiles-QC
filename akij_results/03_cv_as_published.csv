@@ -1,0 +1,6 @@
+Model,scheme,CV_R2_mean,CV_R2_std,CV_MAE_mean,CV_RMSE_mean,folds,repeats,note
+Linear Regression,"KFold(5, shuffle=False) on full 261 (5 contiguous folds); imputer+scaler fit on train split, applied to all rows",-0.1004,0.0605,0.2301,0.2845,5,1,SD across fold test scores; matches submitted Table 2
+Ridge Regression,"KFold(5, shuffle=False) on full 261 (5 contiguous folds); imputer+scaler fit on train split, applied to all rows",-0.1,0.0603,0.23,0.2845,5,1,SD across fold test scores; matches submitted Table 2
+Random Forest,"KFold(5, shuffle=False) on full 261 (5 contiguous folds); imputer+scaler fit on train split, applied to all rows",-0.0127,0.1069,0.2165,0.2739,5,1,SD across fold test scores; matches submitted Table 2
+Gradient Boosting,"KFold(5, shuffle=False) on full 261 (5 contiguous folds); imputer+scaler fit on train split, applied to all rows",-0.1363,0.1104,0.2303,0.29,5,1,SD across fold test scores; matches submitted Table 2
+SVR,"KFold(5, shuffle=False) on full 261 (5 contiguous folds); imputer+scaler fit on train split, applied to all rows",-0.0931,0.105,0.2259,0.2842,5,1,SD across fold test scores; matches submitted Table 2

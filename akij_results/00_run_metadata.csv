@@ -1,0 +1,19 @@
+item,value
+python,3.13.5
+platform,Windows-11-10.0.26300-SP0
+numpy,2.4.4
+pandas,3.0.2
+scipy,1.17.1
+scikit-learn,1.8.0
+statsmodels,0.15.0
+matplotlib,3.10.8
+seaborn,0.13.2
+random_state,42
+permutation_seed,43
+max_r_permutation_seed,44
+positive_control_seed,45
+cusum_permutation_seed,49
+n_perm,200
+n_perm_cusum,1000
+data_file,E:\Ashfakur\MSC\Thesis\QC + Energy\Scripts\Array R1\Akij_Ceramics_Production_Data_90days.xlsx
+runtime_s,97.2

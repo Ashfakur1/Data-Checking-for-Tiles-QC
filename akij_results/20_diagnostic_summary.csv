@@ -1,0 +1,21 @@
+item,value
+n_records / n_days / absent_days,"261 / 87 / [23, 24, 67]"
+train / holdout,days <= 71 (n=204) / days 72-90 (n=57)
+CV scheme (primary),"forward-chaining TimeSeriesSplit(5, gap=3 shifts=1 day) on train; KNNImputer(k=5)+StandardScaler inside folds; folds=5, repeats=1"
+"CV scheme (full-window contiguous folds, reconciliation)","KFold(5, shuffle=False) on full 261 with train-split imputer/scaler"
+best default CV R2 (corrected),-0.1362
+best nested-tuned CV R2,-0.0275
+best holdout R2 (default / tuned),0.0533 / 0.0822
+baseline CV MAE (mean / median dummy),0.2399 / 0.2429
+max |r| train (Fisher CI),"0.1424 [0.005, 0.274]"
+MDE |r| (train / full / adj),0.195 / 0.173 / 0.208
+Shift C effect,"r=-0.2686, p=0.0119, within-shift BH survivor: True (exploratory)"
+Kruskal-Wallis p (train),0.0018
+stationarity (train window),"Welch p=0.969, Brown-Forsythe p=0.543, TOST p=0.000, Pettitt p=0.343, CUSUM perm p=0.216"
+counting-noise variance share / R2 ceiling,0.323 / 0.677
+defect definition / inspection mode (confirmed),"grade_2 = B-grade (flaws <= 5 mm); defect_rate = rejected (flaws > 5 mm); 100% sorter classification; QC audit = one 72-tile lot every 30 min (2nd step, not the data source)"
+permutation p (max across models / max |r|),0.4726 / 0.2388
+positive control,"FAIL at planted R2<=0.10, PASS at R2>=0.15 (best CV R2 0.188)"
+decision rule,"Step 1 PASSES iff (A) max CV R2 across the 5 model families >= 0.00 (forward-chaining TimeSeriesSplit(5, gap=1 day) on the training window, imputer+scaler fitted inside each fold) AND (B) at least 1 of the 7 continuous features survives Benjamini-Hochberg FDR at q=0.05 (two-sided Pearson, train window). Combination: AND - a failure of EITHER condition is enough to FAIL and redirect to Steps 3-4. No 'meaningfully positive' threshold other than R2_MIN is currently defined."
+verdict (AND / OR),FAIL / FAIL
+runtime_s,97.2

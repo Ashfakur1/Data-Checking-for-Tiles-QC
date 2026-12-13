@@ -1,0 +1,9 @@
+variable,mean,sd,cv_pct,min,max,n_unique,skew,tightly_controlled_cv_lt_2pct
+moisture_%,6.2009,0.1324,2.14,6.0,6.5,47,0.419,False
+peak_temp_C,1209.8498,5.1256,0.42,1200.0,1220.0,142,0.13,True
+roller_speed_hz,28.0176,1.2965,4.63,26.0,30.0,39,-0.009,False
+dryer_inlet_temp_C,115.128,2.788,2.42,110.0,120.0,93,-0.023,False
+exhaust_temp_C,175.8467,15.3933,8.75,148.5,200.4,204,-0.078,False
+tile_weight_kg_m2,22.7186,0.1305,0.57,22.497,22.933,187,-0.125,True
+tile_thickness_mm,9.7292,0.147,1.51,9.47,10.03,54,0.12,True
+defect_rate_%,1.671,0.2777,16.62,0.83,2.38,97,0.139,False

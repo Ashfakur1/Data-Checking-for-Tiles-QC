@@ -1,0 +1,6 @@
+Predictor,CV_scheme,CV_R2_mean,CV_R2_std,CV_MAE_mean
+Dummy mean (fit inside each fold),"forward-chaining TimeSeriesSplit(5, gap=3), train window",-0.0269,0.0323,0.2399
+Dummy mean (fit inside each fold),holdout days 72-90 (fitted on train window),-0.0128,,0.1912
+Dummy median (fit inside each fold),"forward-chaining TimeSeriesSplit(5, gap=3), train window",-0.0505,0.0568,0.2429
+Dummy median (fit inside each fold),holdout days 72-90 (fitted on train window),-0.0071,,0.1904
+Dummy mean (full-window contiguous folds),"KFold(5, shuffle=False) on full 261",-0.0443,0.0427,0.2249

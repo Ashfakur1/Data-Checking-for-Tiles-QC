@@ -1,0 +1,36 @@
+Section,Item,Limit / rule
+Grading rule,grade_1 - first quality,Tiles that pass all first-quality criteria (no visible flaw beyond those criteria)
+Grading rule,grade_2 - B-grade,"Second commercial quality: flaws within the B-grade limits, i.e. flaws <= 5 mm (list below)"
+Grading rule,defect_rate - rejected,Tile rejected (not sold as grade 1 or B-grade): any rejection-list defect or flaw > 5 mm (list below)
+Grading rule,Identity check,"defect_rate_% = 100 - grade_1_% - grade_2_% (verified on all 261 records, max rounding error 0.01 pp)"
+B-grade accepted defect,Shade variation,10-20%
+B-grade accepted defect,Liner,1.2-5 mm
+B-grade accepted defect,Glaze drop,0-5 mm
+B-grade accepted defect,Kiln dust,max 3 pcs per tile
+B-grade accepted defect,Water drop,0-5 mm
+B-grade accepted defect,Lumps,0-5 mm
+B-grade accepted defect,Lunette,0-5 mm
+B-grade accepted defect,Press dust,0-5 mm
+B-grade accepted defect,Pinhole,max 3 pcs per tile
+B-grade accepted defect,Iron spot,0-5 mm
+B-grade accepted defect,Charger problem,0-5 mm
+B-grade accepted defect,Chipping,0-5 mm
+B-grade accepted defect,Print problem,0-5 mm
+B-grade accepted defect,Polish scratch,no size limit given on the QC criteria board
+B-grade accepted defect,Contamination,0-5 mm
+B-grade accepted defect,Body crack,0-5 mm
+B-grade accepted defect,Dimple,max 3 pcs per tile
+B-grade accepted defect,Surface crack,0-5 mm
+Rejection defect (defect_rate),Lamination,any occurrence - no B-grade allowance
+Rejection defect (defect_rate),Colour drop,any occurrence - no B-grade allowance
+Rejection defect (defect_rate),Glaze drop,any occurrence - no B-grade allowance
+Rejection defect (defect_rate),Cooling crack,above 5 mm
+Rejection defect (defect_rate),Surface crack,above 5 mm
+Rejection defect (defect_rate),Chipping,above 5 mm
+Rejection defect (defect_rate),Broken,above 5 mm
+Rejection defect (defect_rate),Body crack,above 5 mm
+Rejection defect (defect_rate),Shade variation,beyond the B-grade 10-20% allowance
+Inspection process,Step 1 - sorting line,"Sorters classify EVERY tile on the line into grade 1 / B-grade / rejected (complete 100% classification, not a sample)"
+Inspection process,Step 2 - Quality Control department audit,One lot of 72 tiles is checked every 30 minutes; this is a second-step audit of the sorting and does NOT generate the recorded grade/defect percentages
+Inspection process,Shift defect rate,"Rejected tiles / total tiles classified in the shift; approx. 6,707 tiles per shift (5,314-8,053, from production m2 / 0.36 m2 per tile)"
+Source,QC criteria board,Transcribed from the plant's wall-mounted QC criteria board

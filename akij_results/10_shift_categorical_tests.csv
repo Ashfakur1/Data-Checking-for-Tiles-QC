@@ -1,0 +1,16 @@
+window,test,statistic,p_value,detail
+train,Kruskal-Wallis omnibus (defect rate across shifts A/B/C),12.6757,0.0018,epsilon^2 = 0.0531
+train,One-way ANOVA omnibus (sensitivity),6.6773,0.0016,"Shift A: mean 1.705, sd 0.294, n 68; Shift B: mean 1.580, sd 0.227, n 68; Shift C: mean 1.746, sd 0.305, n 68"
+train,Shapiro-Wilk normality of defect rate,0.9942,0.6118,skewness = 0.095 (justifies Kruskal-Wallis as primary)
+train:Shift A,distribution summary,-0.1454,0.8438,"mean 1.705, sd 0.294, median 1.720, n 68"
+train:Shift B,distribution summary,0.1196,0.5805,"mean 1.580, sd 0.227, median 1.555, n 68"
+train:Shift C,distribution summary,-0.0721,0.7821,"mean 1.746, sd 0.305, median 1.760, n 68"
+full,Kruskal-Wallis omnibus (defect rate across shifts A/B/C),15.1631,0.0005,epsilon^2 = 0.0510
+full,One-way ANOVA omnibus (sensitivity),8.2715,0.0003,"Shift A: mean 1.708, sd 0.293, n 87; Shift B: mean 1.576, sd 0.223, n 87; Shift C: mean 1.730, sd 0.290, n 87"
+full,Shapiro-Wilk normality of defect rate,0.9942,0.4224,skewness = 0.139 (justifies Kruskal-Wallis as primary)
+full:Shift A,distribution summary,-0.0199,0.6566,"mean 1.708, sd 0.293, median 1.710, n 87"
+full:Shift B,distribution summary,-0.0232,0.874,"mean 1.576, sd 0.223, median 1.590, n 87"
+full:Shift C,distribution summary,0.0126,0.7774,"mean 1.730, sd 0.290, median 1.720, n 87"
+train,"A vs B (train, MWU)",,0.0076,"BH adj. p = [0.0114, 0.4308, 0.0025]"
+train,"A vs C (train, MWU)",,0.4308,"BH adj. p = [0.0114, 0.4308, 0.0025]"
+train,"B vs C (train, MWU)",,0.0008,"BH adj. p = [0.0114, 0.4308, 0.0025]"

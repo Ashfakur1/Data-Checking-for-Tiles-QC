@@ -1,0 +1,10 @@
+Model,config,holdout_R2,holdout_MAE,holdout_RMSE
+Linear Regression,default,-0.1778,0.2015,0.2692
+Ridge Regression,default,-0.1768,0.2015,0.2691
+Random Forest,default,0.0533,0.1737,0.2414
+Gradient Boosting,default,-0.019,0.1806,0.2504
+SVR,default,-0.2226,0.2114,0.2743
+Ridge Regression,tuned on train (inner TSS): {'alpha': np.float64(1000.0)},-0.0346,0.192,0.2523
+Random Forest,"tuned on train (inner TSS): {'max_depth': 4, 'min_samples_leaf': 1, 'n_estimators': 300}",0.0506,0.1795,0.2417
+Gradient Boosting,"tuned on train (inner TSS): {'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.0822,0.1819,0.2377
+SVR,"tuned on train (inner TSS): {'C': 0.1, 'gamma': 0.01}",-0.0763,0.1939,0.2574

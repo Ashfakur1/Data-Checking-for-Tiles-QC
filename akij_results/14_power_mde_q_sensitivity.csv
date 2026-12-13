@@ -1,0 +1,14 @@
+metric,value,detail
+records (train / full / effective),204 / 261 / 180,effective n uses lag-1 rho=0.184
+"min detectable |r| (80% power, two-sided, alpha=.05, train n=204)",0.1951,= R2 0.0381
+"min detectable |r| (80% power, full n=261)",0.1727,= R2 0.0298; BH gate at q=.05 with m=7 needs |r| >= 0.165
+"min detectable |r| (80% power, effective n)",0.2075,autocorrelation-adjusted
+observed max |r| (train window),0.1424,"Fisher-z 95% CI [0.005, 0.274] - excludes 0.195? False"
+observed max |r| (full window),0.1042,"Fisher-z 95% CI [-0.017, 0.223]"
+MDE / observed max|r| ratio (train),1.37,the protocol could not have detected effects smaller than this multiple of the observed association
+"observed |r| in Shift C (full window, exploratory)",0.2686,p=0.0119; survives within-shift BH: True
+BH survivors at q=0.05 (train / full),0 / 0,sensitivity of the correction gate 
+BH survivors at q=0.1 (train / full),0 / 0,sensitivity of the correction gate 
+BH survivors at q=0.15 (train / full),0 / 0,sensitivity of the correction gate 
+BH survivors at q=0.2 (train / full),0 / 0,sensitivity of the correction gate 
+BH survivors at q=0.25 (train / full),0 / 0,sensitivity of the correction gate 
